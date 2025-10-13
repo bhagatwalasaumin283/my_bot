@@ -1,12 +1,16 @@
+/home/saumin/dev_ws/install/my_bot/share/my_bot/config/drive.rviz
 /home/saumin/dev_ws/install/my_bot/share/my_bot/config/empty.yaml
 /home/saumin/dev_ws/install/my_bot/share/my_bot/config/view1.rviz
 /home/saumin/dev_ws/install/my_bot/share/my_bot/description/gazebo_control.xacro
 /home/saumin/dev_ws/install/my_bot/share/my_bot/description/inertial_macros.xacro
+/home/saumin/dev_ws/install/my_bot/share/my_bot/description/lidar.xacro
 /home/saumin/dev_ws/install/my_bot/share/my_bot/description/robot.urdf.xacro
 /home/saumin/dev_ws/install/my_bot/share/my_bot/description/robot_core.xacro
 /home/saumin/dev_ws/install/my_bot/share/my_bot/launch/launch_sim.launch.py
 /home/saumin/dev_ws/install/my_bot/share/my_bot/launch/rsp.launch.py
 /home/saumin/dev_ws/install/my_bot/share/my_bot/worlds/empty.world
+/home/saumin/dev_ws/install/my_bot/share/my_bot/worlds/obstacle.world
+/home/saumin/dev_ws/install/my_bot/share/my_bot/worlds/obstacle1.world
 /home/saumin/dev_ws/install/my_bot/share/ament_index/resource_index/package_run_dependencies/my_bot
 /home/saumin/dev_ws/install/my_bot/share/ament_index/resource_index/parent_prefix_path/my_bot
 /home/saumin/dev_ws/install/my_bot/share/my_bot/environment/ament_prefix_path.sh

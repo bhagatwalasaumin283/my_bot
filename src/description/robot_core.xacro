@@ -18,6 +18,10 @@
 <material name="black">
 <color rgba="0 0 0 1" />
 </material>
+
+<material name="red">
+<color rgba="1 0 0 1" />
+</material>
 <!-- Base link-->
 <link name = "base_link">
 
@@ -47,7 +51,7 @@
  <origin xyz="0.15 0 0.075" rpy="0 0 0" />
  </xacro:inertial_box>
  </link>
-  <gazebo reference="left_wheel">
+  <gazebo reference="chassis">
         <material>Gazebo/White</material>
     </gazebo>
 
@@ -75,7 +79,7 @@
 <origin xyz="0 0 0" rpy="0 0 0" />
 </xacro:inertial_cylinder>
 </link>
-  <gazebo reference="chassis">
+  <gazebo reference="left_wheel">
         <material>Gazebo/Blue</material>
     </gazebo>
 
