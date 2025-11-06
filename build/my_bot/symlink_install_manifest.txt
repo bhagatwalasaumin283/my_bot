@@ -1,6 +1,7 @@
 /home/saumin/dev_ws/install/my_bot/share/my_bot/config/drive.rviz
 /home/saumin/dev_ws/install/my_bot/share/my_bot/config/empty.yaml
 /home/saumin/dev_ws/install/my_bot/share/my_bot/config/view1.rviz
+/home/saumin/dev_ws/install/my_bot/share/my_bot/description/camera.xacro
 /home/saumin/dev_ws/install/my_bot/share/my_bot/description/gazebo_control.xacro
 /home/saumin/dev_ws/install/my_bot/share/my_bot/description/inertial_macros.xacro
 /home/saumin/dev_ws/install/my_bot/share/my_bot/description/lidar.xacro
